@@ -1,0 +1,24 @@
+Copyright (c) 2026 Christopher Campbell. All rights reserved in material owned by Christopher Campbell.
+
+PROPRIETARY SOFTWARE AND DOCUMENTATION — RESERVED RIGHTS
+
+No permission to use, copy, modify, distribute, sublicense, deploy, or commercialize
+the proprietary material is granted by this notice or by access to this repository.
+Such permissions require a separate written authorization from the applicable
+rights holder, except as permitted by applicable law or an existing license.
+
+Third-party components, contributed material, and material already supplied under
+another license remain subject to their controlling licenses and ownership.
+This notice does not replace those terms, claim ownership of another author's
+work, or revoke permissions previously granted. Existing written agreements remain
+controlling within their scope.
+
+Commercial licensing and other permissions may be requested from the maintainer.
+No warranty or support obligation is granted by this notice. Mandatory rights and
+exceptions under applicable law are unaffected.
+
+SCOPE EXCEPTION — EVALUATOR FILES
+
+The exact files listed in RIGHTS.md are licensed under Apache-2.0, as reproduced
+in LICENSE-EVALUATOR. Their existing and new Apache grants are not restricted by
+the reserved-rights server notice above.

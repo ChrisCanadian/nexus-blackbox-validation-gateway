@@ -142,3 +142,7 @@ See [`ATTRIBUTION.md`](ATTRIBUTION.md) for local authorship, Nexus lineage, exte
 ## Claim ceiling
 
 A successful run establishes only that the recorded opaque target, version, evaluator-supplied provider configuration, and challenge inputs satisfied the stated observable invariants at that time. It is not source disclosure, a whole-system proof, an independent security audit, or universal certification of Nexus Synapse.
+
+## Licensing and rights
+
+The server and other otherwise-unlicensed local material have reserved rights under [LICENSE](LICENSE). The standalone evaluator scripts, challenge schema and example listed in [RIGHTS.md](RIGHTS.md) are Apache-2.0 licensed under [LICENSE-EVALUATOR](LICENSE-EVALUATOR). Historical failure results and diagnostic explanations are retained unchanged.

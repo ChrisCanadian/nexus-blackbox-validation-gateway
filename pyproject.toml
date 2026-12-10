@@ -3,6 +3,7 @@ requires = ["setuptools>=70"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = {text = "LicenseRef-Proprietary AND Apache-2.0"}
 name = "nexus-blackbox-validation-gateway"
 version = "0.2.0"
 description = "Public-safe black-box validation gateway for opaque AI runtime targets"

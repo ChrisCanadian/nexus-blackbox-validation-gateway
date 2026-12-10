@@ -20,6 +20,6 @@ That influence concerns attribution practice only. It does not imply Moon Source
 
 ## Permission and claim ceiling
 
-This repository currently states no broad license grant. Public availability does not itself grant reuse rights; any later repository license and the controlling terms of external components must be followed. No permission is implied for private Nexus source, data, prompts, schemas, adapters, credentials, or deployment material.
+The root LICENSE reserves the server and other otherwise-unlicensed local material. The evaluator scripts, schema and example listed in RIGHTS.md are separately licensed under Apache-2.0 (LICENSE-EVALUATOR). Third-party terms remain controlling. No permission is implied for private Nexus source, data, prompts, schemas, adapters, credentials, or deployment material.
 
 See the [Nexus portfolio credits policy](https://github.com/ChrisCanadian/nexus-synapse-engineering-portfolio/blob/main/CREDITS_AND_ATTRIBUTION.md) for the cross-repository operation.
